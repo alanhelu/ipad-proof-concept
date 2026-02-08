@@ -1,0 +1,17 @@
+{
+  "name": "ipad-proof-concept",
+  "version": "1.0.0",
+  "description": "Proof of concept for iPad-optimized web interactions",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:62618/git/alanhelu/ipad-proof-concept"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
